@@ -1,6 +1,8 @@
 name: Build Android APK (HTML to APK Builder)
 
 on:
+  pull_request:
+
   push:
     branches: [ main, master ]
   workflow_dispatch:
